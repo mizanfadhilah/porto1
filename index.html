@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio pribadi Mizan Fadhilah" />
+  <title>Mizan Fadhilah — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="resume" id="resume">
+    <header class="hero">
+      <div class="intro">
+        <p class="hello">Hello I’m</p>
+        <h1>Mizan Fadhilah</h1>
+        <div class="tabs" role="tablist" aria-label="Portfolio navigation">
+          <button class="tab active" id="infoTab" role="tab" aria-selected="true" aria-controls="infoPanel">Information</button>
+          <button class="tab" id="projectsTab" role="tab" aria-selected="false" aria-controls="projectsPanel">Projects</button>
+        </div>
+      </div>
+      <div class="portrait-wrap">
+        <!-- Ganti portrait.jpg dengan foto Anda sendiri -->
+        <img class="portrait" src="MFphoto.jpg" alt="Foto profil Mizan Fadhilah"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='grid'">
+        <div class="portrait-fallback" aria-hidden="true">MF</div>
+      </div>
+    </header>
+
+    <section class="panel active-panel" id="infoPanel" role="tabpanel" aria-labelledby="infoTab">
+      <section class="profile section-block">
+        <h2><span>Profile</span></h2>
+        <p>I am a passionate Full-Stack Web Developer with 1.5 year of experience, with specializing in Front-End Development. I craft and compelling modern websites, responsive, and user-friendly web applications.</p>
+      </section>
+
+      <div class="columns">
+        <aside class="sidebar">
+          <section class="section-block">
+            <h2><span>Skills</span></h2>
+            <ul class="compact-list">
+              <li>Brand Identity Design</li><li>html</li><li>tailwind css</li>
+              <li>javascript</li><li>python</li><li>C++</li>
+            </ul>
+          </section>
+
+          <section class="section-block tools">
+            <h2><span>Tools &amp; Technologies</span></h2>
+            <ul class="tool-list">
+              <li><i class="devicon-vscode-plain"></i>Vscode</li>
+              <li><i class="devicon-pycharm-plain"></i>Pycharm</li>
+              <li><i class="devicon-javascript-plain"></i>JavaScript</li>
+              <li><i class="devicon-github-plain"></i>GitHub</li>
+              <li><i class="devicon-git-plain"></i>Git</li>
+              <li><i class="devicon-mysql-original colored"></i>MySQL</li>
+              <li><i class="devicon-postgresql-plain colored"></i>PostgreSQL</li>
+              <li><i class="devicon-codex-plain colored"></i>Artificial Intelligence</li>
+              <li><i class="fa-brands fa-wordpress"></i>Wordpress</li>
+            </ul>
+          </section>
+        </aside>
+
+        <div class="main-column">
+          <section class="section-block experience">
+            <h2><span>Experience</span></h2>
+            <article class="job">
+              <div class="job-meta"><strong>Remote /</strong><b>2026</b></div>
+              <div class="job-content">
+                <h3>Freelance</h3>
+                <ul><li>Creating a local coffee shop website with a modern vibe and a dark theme that has a feature to order through WhatsApp. </li>
+                  <li>Creating the first barbershop website in its field with features to book chairs, styles, and easy payment.</li>
+                  <li>Building a digital ordering system for a home ceramic store with a modern and futuristic look, offering various models, prices, and quality tailored to user needs.</li></ul>
+              </div>
+            </article>
+            <article class="job">
+              <div class="job-meta"><strong>More than just a Website /</strong><b>2026</b></div>
+              <div class="job-content">
+                <h3>Collaboration Pycharm app</h3>
+                <ul><li>Finding a natural idea and developing it through digital media in the form of a koi pond simulation with water ripple effects.</li>
+                  <li>realizing one of the physical game hobbies into a simple digital version that can be played by 2 users, which is a chess board game, and can also be played against the computer with various difficulty levels</li>
+                  </ul>
+              </div>
+            </article>
+          </section>
+
+          <section class="section-block education">
+            <h2><span>Education</span></h2>
+            <div class="education-row"><b>2019-2023</b><span>: Aerospace Engineering - University</span></div>
+            <div class="education-row"><b>2021</b><span>: C++ Programming - arduino and proteus</span></div>
+            <div class="education-row"><b>2025-2026</b><span>: Web developer - website, app, and mobile</span></div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel projects-panel" id="projectsPanel" role="tabpanel" aria-labelledby="projectsTab" hidden>
+      <div class="projects-heading">
+        <div><p class="eyebrow">SELECTED WORK</p><h2>My Projects<span class="dot">.</span></h2></div>
+        <p class="projects-note">A selection of creative work, experiments, and digital experiences.</p>
+      </div>
+      <div class="project-carousel-controls" aria-label="Navigasi Project">
+        <span class="projectCount" id="projectCount" aria-label="polite">01/04</span>
+        <div class="project-arrows">
+          <button type="button" id="projectPrev" aria-label="Project sebelumnya">←</button>
+          <button type="button" id="projectNext" aria-label="Project berikutnya">→</button>
+        </div>
+      </div>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <footer class="contact">
+      <a href="mailto:mizanfdlh@gmail.com"><span class="contact-symbol">✉</span><span>mizanfdlh@gmail.com</span></a>
+      <a href="tel:+62895348758254"><span class="contact-symbol">◔</span><span>+62 895348758254</span></a>
+      <a href="https://www.linkedin.com/in/fadhilah-m-6803b941b/" target="_blank" rel="noreferrer"><span class="contact-symbol">in</span><span>linkedin.com/in/fadhilah-m</span></a>
+    </footer>
+  </main>
+
+  <dialog class="project-dialog" id="projectDialog">
+    <button class="dialog-close" id="closeDialog" aria-label="Tutup detail project">×</button>
+    <p class="eyebrow" id="dialogCategory">PROJECT DETAIL</p>
+    <h2 id="dialogTitle"></h2>
+    <p id="dialogDescription"></p>
+    <div class="dialog-meta"><span id="dialogYear"></span><span id="dialogRole"></span></div>
+    <a class="dialog-link" id="dialogLink" href="#" target="_blank" rel="noreferrer">View project ↗</a>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
